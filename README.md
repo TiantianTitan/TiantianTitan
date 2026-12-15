@@ -9,9 +9,8 @@
 
   <p>
     <a href="#profile"><kbd>01 PROFILE</kbd></a>&nbsp;
-    <a href="#featured"><kbd>02 FEATURED BUILD</kbd></a>&nbsp;
-    <a href="#stack"><kbd>03 SKILL TREE</kbd></a>&nbsp;
-    <a href="#activity"><kbd>05 LIVE ACTIVITY</kbd></a>
+    <a href="#stack"><kbd>02 SKILL TREE</kbd></a>&nbsp;
+    <a href="#activity"><kbd>04 LIVE ACTIVITY</kbd></a>
   </p>
 </div>
 
@@ -39,42 +38,9 @@
   </tr>
 </table>
 
-<a id="featured"></a>
-
-## `02 // FEATURED BUILD — CODEX ANIME PETS`
-
-<table>
-  <tr>
-    <td width="66%" valign="top">
-      <h3><a href="https://github.com/TiantianTitan/codex-anime-pets">Codex Anime Pets ↗</a></h3>
-      <p>A production pipeline that turns character art into installable Codex v2 animated desktop companions. Every pet is designed as a complete, testable animation system—not a static illustration.</p>
-    </td>
-    <td width="34%" valign="top">
-      <p><code>09</code> animation states</p>
-      <p><code>16</code> gaze directions</p>
-      <p><code>2D + 3D</code> visual styles</p>
-      <p><code>QA</code> deterministic atlas validation</p>
-    </td>
-  </tr>
-</table>
-
-<table align="center">
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/TiantianTitan/codex-anime-pets/f843c0969858095408880281616caa39a0aff095/work/xiao/2d/qa/previews/idle.gif" width="118" alt="Xiao idle animation" /></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/TiantianTitan/codex-anime-pets/f843c0969858095408880281616caa39a0aff095/work/dan-heng-imbibitor-lunae/2d/qa/previews/waving.gif" width="118" alt="Dan Heng waving animation" /></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/TiantianTitan/codex-anime-pets/f843c0969858095408880281616caa39a0aff095/work/jing-yuan/2d/qa/previews/jumping.gif" width="118" alt="Jing Yuan jumping animation" /></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/TiantianTitan/codex-anime-pets/f843c0969858095408880281616caa39a0aff095/work/zhongli/2d/qa/previews/review.gif" width="118" alt="Zhongli review animation" /></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/TiantianTitan/codex-anime-pets/f843c0969858095408880281616caa39a0aff095/work/raiden-mei/3d/qa/previews/running.gif" width="118" alt="Raiden Mei processing animation" /></td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://github.com/TiantianTitan/codex-anime-pets"><strong>OPEN THE ANIMATION SYSTEM →</strong></a>
-</p>
-
 <a id="stack"></a>
 
-## `03 // SKILL TREE`
+## `02 // SKILL TREE`
 
 <p align="center">
   <img width="100%" src="https://github.com/TiantianTitan/TiantianTitan/raw/refs/heads/main/assets/skill-tree.svg" alt="Animated full-stack skill tree" />
@@ -82,7 +48,7 @@
     <sub>A practical capability map: clear scope, technologies, and delivery focus.</sub>
 </p>
 
-## `04 // HUMAN SIGNAL`
+## `03 // HUMAN SIGNAL`
 
 <p align="center">
   <code>🎤 KARAOKE</code>&nbsp;&nbsp;
@@ -114,7 +80,7 @@ Développeur full-stack freelance, je réalise le développement de produits et 
 
 <a id="activity"></a>
 
-## `05 // LIVE CONTRIBUTION STREAM`
+## `04 // LIVE CONTRIBUTION STREAM`
 
 <p align="center">
   <picture>
@@ -126,7 +92,7 @@ Développeur full-stack freelance, je réalise le développement de produits et 
   <sub>Generated daily from the live contribution graph.</sub>
 </p>
 
-## `06 // ACTIVITY TELEMETRY`
+## `05 // ACTIVITY TELEMETRY`
 
 <div align="center">
   <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TiantianTitan&theme=github_dark" alt="TiantianTitan's GitHub profile summary" />
