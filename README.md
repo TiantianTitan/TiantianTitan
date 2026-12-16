@@ -11,7 +11,8 @@
     <a href="#profile"><kbd>01 PROFILE</kbd></a>&nbsp;
     <a href="#featured"><kbd>02 FEATURED BUILD</kbd></a>&nbsp;
     <a href="#stack"><kbd>03 SKILL TREE</kbd></a>&nbsp;
-    <a href="#activity"><kbd>05 LIVE ACTIVITY</kbd></a>
+    <a href="#projects"><kbd>04 FRIEMI</kbd></a>&nbsp;
+    <a href="#activity"><kbd>06 LIVE ACTIVITY</kbd></a>
   </p>
 </div>
 
@@ -82,7 +83,28 @@
     <sub>A practical capability map: clear scope, technologies, and delivery focus.</sub>
 </p>
 
-## `04 // HUMAN SIGNAL`
+<a id="projects"></a>
+
+## `04 // SELECTED PERSONAL PROJECT`
+
+<table>
+  <tr>
+    <td width="68%" valign="top">
+      <h3><code>WEB / SOCIAL / COMMUNITY</code><br /><a href="https://github.com/friemidev/friemi">FRIEMI ↗</a></h3>
+      <p>A multilingual activity discovery and meetup platform for life abroad—connecting city events, group plans, messaging, social footprints, and offline game tools.</p>
+      <p><code>TypeScript</code> <code>Next.js</code> <code>Prisma</code> <code>Supabase</code> <code>Redis</code></p>
+    </td>
+    <td width="32%" valign="top">
+      <h3>PRODUCT FOCUS</h3>
+      <p><code>DISCOVER</code> city activities</p>
+      <p><code>ORGANIZE</code> group plans</p>
+      <p><code>CONNECT</code> people and places</p>
+      <p><code>LANGUAGES</code> 中文 · English · Français</p>
+    </td>
+  </tr>
+</table>
+
+## `05 // HUMAN SIGNAL`
 
 <p align="center">
   <code>🎤 KARAOKE</code>&nbsp;&nbsp;
@@ -99,7 +121,7 @@
 
 ### `自由职业全栈开发者`
 
-自由职业全栈开发者，提供产品与软件开发、代码维护、数据库管理和平台运维服务。工作之外喜欢唱 K、乒乓球、电影、徒步和阅读。
+自由职业全栈开发者，提供产品与软件开发、代码维护、数据库管理和平台运维服务。个人项目是面向海外生活场景的多语言活动与组局平台 Friemi；工作之外喜欢唱 K、乒乓球、电影、徒步和阅读。
 
 </details>
 
@@ -108,13 +130,13 @@
 
 ### `Développeur full-stack freelance`
 
-Développeur full-stack freelance, je réalise le développement de produits et de logiciels, la maintenance du code, la gestion des bases de données et l'exploitation de plateformes. En dehors du code, j'aime le karaoké, le tennis de table, le cinéma, la randonnée et la lecture.
+Développeur full-stack freelance, je réalise le développement de produits et de logiciels, la maintenance du code, la gestion des bases de données et l'exploitation de plateformes. Mon projet personnel est Friemi, une plateforme multilingue de découverte d'activités et d'organisation de sorties ; en dehors du code, j'aime le karaoké, le tennis de table, le cinéma, la randonnée et la lecture.
 
 </details>
 
 <a id="activity"></a>
 
-## `05 // LIVE CONTRIBUTION STREAM`
+## `06 // LIVE CONTRIBUTION STREAM`
 
 <p align="center">
   <picture>
@@ -126,7 +148,7 @@ Développeur full-stack freelance, je réalise le développement de produits et 
   <sub>Generated daily from the live contribution graph.</sub>
 </p>
 
-## `06 // ACTIVITY TELEMETRY`
+## `07 // ACTIVITY TELEMETRY`
 
 <div align="center">
   <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TiantianTitan&theme=github_dark" alt="TiantianTitan's GitHub profile summary" />
